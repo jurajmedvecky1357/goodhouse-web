@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Good House: stavebný a technický dozor pre investorov</title>
+<meta name="description" content="Stavebný a technický dozor pre investorov. Kontrolujeme kvalitu, termíny a cenu stavby od stavebného povolenia po kolaudáciu, v Bratislave a okolí.">
+<meta name="theme-color" content="#05090f">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="fonts/manrope-latin-ext.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website"><meta property="og:locale" content="sk_SK"><meta property="og:site_name" content="Good House">
+<meta property="og:title" content="Good House: stavebný a technický dozor pre investorov">
+<meta property="og:description" content="Kontrolujeme kvalitu, termíny a cenu stavby od stavebného povolenia po kolaudáciu, v Bratislave a okolí.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Good House s.r.o.","url":"https://goodhouse.sk/","email":"info@goodhouse.sk","telephone":["+421908542579","+421911916616"],"address":{"@type":"PostalAddress","streetAddress":"Fučíkova 698/264","postalCode":"925 21","addressLocality":"Sládkovičovo","addressCountry":"SK"},"areaServed":"Bratislava a okolie","sameAs":["https://www.facebook.com/goodhousesk"]}</script>
+</head>
+<body>
+<a class="skip" href="#top">Preskočiť na obsah</a>
+
+<header class="hd" id="hd">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Good House, úvod"><img src="img/logo-white.png" width="360" height="71" alt="Good House"></a>
+    <nav class="nav" id="nav" aria-label="Hlavné menu">
+      <a href="#sluzby">Služby</a><a href="#postup">Postup</a><a href="#referencie">Referencie</a><a href="#opravnenia">Oprávnenia</a><a href="#otazky">Otázky</a>
+    </nav>
+    <a class="tel" href="tel:+421908542579" aria-label="Zavolať +421 908 542 579"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5 9 4l1.2 4-2 1.6a13 13 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.5c0 1.700-1.300 3-3 3A14.500 14.500 0 0 1 3.500 6.500c0-1.700 1.300-3 3-3z"/></svg><span>+421 908 542 579</span></a>
+    <a class="btn btn--p" href="#ponuka">Požiadať o ponuku</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+  </div>
+</header>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero" aria-labelledby="hero-h">
+    <div class="grab" id="grab" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-in">
+        <h1 id="hero-h"><span>Stavebný</span> <span>a technický dozor</span> <span>pre investorov</span></h1>
+        <p class="lead">Kontrolujeme kvalitu, termíny a cenu vašej stavby od stavebného povolenia po kolaudáciu, v Bratislave a okolí. Na stavbách pracujeme 20 rokov.</p>
+        <form class="ask-wrap" id="ask" autocomplete="off" novalidate>
+          <label class="ask-l" for="ask-in">Čo staviate?</label>
+          <div class="ask">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V21h-6v-6H9v6H3z"/></svg>
+            <input id="ask-in" type="text" placeholder="rodinný dom" aria-describedby="res">
+            <button class="btn btn--p" type="submit" aria-label="Ukázať"><span>Ukázať</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button>
+          </div>
+          <div class="chips" role="group" aria-label="Typ stavby">
+            <button class="chip" type="button" data-shape="byt" aria-pressed="true">Bytový dom</button>
+            <button class="chip" type="button" data-shape="dom" aria-pressed="false">Rodinný dom</button>
+            <button class="chip" type="button" data-shape="hala" aria-pressed="false">Hala</button>
+            <button class="chip" type="button" data-shape="most" aria-pressed="false">Most a doprava</button>
+          </div>
+          <div class="res" id="res" aria-live="polite">
+            <p id="res-t">Bytový dom: technický dozor investora, kontrola kvality, termínov a ceny.</p>
+            <a class="btn btn--g" id="res-cta" href="#ponuka" data-kind="Bytový dom">Požiadať o ponuku
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAKTY -->
+  <section class="facts" aria-label="Fakty o firme">
+    <div class="wrap">
+      <p><b>20 rokov</b>na stavbách ako stavbyvedúci, projektoví manažéri a dozor</p>
+      <p><b>ISO 9001:2016</b>osvedčenie pre systém manažérstva kvality a oprávnenia SKSI</p>
+      <p><b>Slovensko a Holandsko</b>od rodinných domov po mosty a tunely</p>
+    </div>
+  </section>
+
+  <!-- POD OMIETKOU -->
+  <section class="under" id="preco" aria-label="Prečo dozor">
+    <div class="under-pin">
+      <div class="wall">
+        <figure><img src="img/x-kanal.webp" width="640" height="480" alt="Vodorovné potrubie zasekané v tehlovej priečke" loading="lazy" decoding="async"><figcaption>Kanalizácia vedená v priečke hrubej 115 mm</figcaption></figure>
+        <figure><img src="img/x-prasklina.webp" width="640" height="480" alt="Meradlo priložené k praskline v tehlovom murive" loading="lazy" decoding="async"><figcaption>Prasklina v nosnom murive, v projekte chýbala dilatácia</figcaption></figure>
+        <figure><img src="img/x-okno.webp" width="640" height="480" alt="Ostenie okna s vloženým polystyrénom" loading="lazy" decoding="async"><figcaption>Okno kotvené cez polystyrén</figcaption></figure>
+        <figure><img src="img/x-strop.webp" width="640" height="480" alt="Zatečený strop s odlupujúcou sa omietkou" loading="lazy" decoding="async"><figcaption>Strop po dlhodobom zatekaní</figcaption></figure>
+        <figure><img src="img/x-izolacia.webp" width="640" height="480" alt="Odkopaný sokel domu s hydroizoláciou" loading="lazy" decoding="async"><figcaption>Nesprávne napojenie hydroizolácie</figcaption></figure>
+        <div class="wall-t"><h2>Toto sme našli pri kontrolách</h2><p>Preto každú časť stavby kontrolujeme pred zakrytím, zapisujeme ju do stavebného denníka a dokladáme fotografiami.</p></div>
+        <figure><img src="img/x-plesen.webp" width="640" height="480" alt="Tehlová stena s bielymi mapami plesne" loading="lazy" decoding="async"><figcaption>Plesnivé steny po zatekaní do muriva</figcaption></figure>
+        <figure><img src="img/x-zasuvka.webp" width="640" height="480" alt="Meter pri otvore po zásuvke v omietke" loading="lazy" decoding="async"><figcaption>Otvor po zle osadenej zásuvke</figcaption></figure>
+      </div>
+      <div class="plaster" id="plaster"><div class="wrap"><p>Chyba, ktorú zakryje omietka alebo podlaha, sa opravuje najdrahšie.</p></div></div>
+      <div class="lens" id="lens" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- SLUŽBY -->
+  <section class="sec" id="sluzby" aria-labelledby="sluzby-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="sluzby-h">Dozor, manažment a&nbsp;inšpekcia stavieb</h2>
+        <p class="lead">Rozsah dohodneme podľa stavby, od jednej kontroly po dozor počas celej výstavby.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-st" id="svc-st" aria-hidden="true">
+          <img class="on" src="img/sluzba-technicky-dozor-1000.webp" srcset="img/sluzba-technicky-dozor-640.webp 640w, img/sluzba-technicky-dozor-1000.webp 1000w" sizes="(max-width:1000px) 10px, 46vw" width="1000" height="1250" alt="" loading="lazy" decoding="async">
+          <img src="img/sluzba-stavebny-dozor-1000.webp" srcset="img/sluzba-stavebny-dozor-640.webp 640w, img/sluzba-stavebny-dozor-1000.webp 1000w" sizes="(max-width:1000px) 10px, 46vw" width="1000" height="1250" alt="" loading="lazy" decoding="async">
+          <img src="img/sluzba-manazment-1000.webp" srcset="img/sluzba-manazment-640.webp 640w, img/sluzba-manazment-1000.webp 1000w" sizes="(max-width:1000px) 10px, 46vw" width="1000" height="1250" alt="" loading="lazy" decoding="async">
+          <img src="img/sluzba-inspekcia-1000.webp" srcset="img/sluzba-inspekcia-640.webp 640w, img/sluzba-inspekcia-1000.webp 1000w" sizes="(max-width:1000px) 10px, 46vw" width="1000" height="1250" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="svc-l">
+        <article class="sv" data-i="0">
+          <div class="sv-ph"><img src="img/sluzba-technicky-dozor-1000.webp" srcset="img/sluzba-technicky-dozor-640.webp 640w, img/sluzba-technicky-dozor-1000.webp 1000w" sizes="(max-width:1000px) 100vw, 10px" width="1000" height="1250" alt="Montáž väzníkov haly autožeriavom" loading="lazy" decoding="async"></div>
+          <h3>Technický dozor investora</h3>
+          <p>Trvalý aj občasný. Zastupujeme vás na stavbe a kontrolujeme kvalitu, termíny a cenu. Rozsah si vyberiete v zmluve.</p>
+          <ul class="scope"><li>Kontrola častí stavby pred zakrytím</li><li>Kontrola kvality prác a súladu s projektom</li><li>Kontrola harmonogramu a nákladov</li><li>Odsúhlasenie súpisov prác a naviac prác</li><li>Kontrolné dni so zápisom a fotodokumentáciou</li></ul>
+          <details class="more"><summary>Celý rozsah<i></i></summary><ul class="scope"><li>Poradenstvo pri stavebnom zámere</li><li>Výberové konania na dodávateľa a ich vyhodnotenie</li><li>Poradenstvo pri zmluve o dielo</li><li>Komunikácia s úradmi a dodávateľmi</li><li>Oboznámenie so stavebnou dokumentáciou</li><li>Podmienky stavebného povolenia</li><li>Zápisy v stavebnom denníku</li><li>Poradenstvo pri zmenách projektu</li><li>Evidencia chýb a nedostatkov</li><li>Prevzatie stavby od dodávateľa</li><li>Konečná faktúra, zádržné a garančná zábezpeka</li><li>Účasť na kolaudácii a odovzdaní</li></ul></details>
+        </article>
+        <article class="sv" data-i="1">
+          <div class="sv-ph"><img src="img/sluzba-stavebny-dozor-1000.webp" srcset="img/sluzba-stavebny-dozor-640.webp 640w, img/sluzba-stavebny-dozor-1000.webp 1000w" sizes="(max-width:1000px) 100vw, 10px" width="1000" height="1250" alt="Prístavba školy so sivou plechovou strechou pred dokončením terénu" loading="lazy" decoding="async"></div>
+          <h3>Stavebný dozor</h3>
+          <p>Vyžaduje ho stavebný zákon, keď staviate svojpomocne. Odborne vedieme uskutočňovanie stavby až po kolaudáciu.</p>
+          <ul class="scope"><li>Tlačivo o stavebnom dozore pre stavebný úrad</li><li>Podmienky stavebného povolenia</li><li>Kontrola častí stavby pred zakrytím</li><li>Kontrola kvality prác a dodávok</li><li>Účasť na kolaudácii a odovzdaní</li></ul>
+          <details class="more"><summary>Celý rozsah<i></i></summary><ul class="scope"><li>Oboznámenie so stavebnou dokumentáciou</li><li>Zápisy v stavebnom denníku</li><li>Organizácia kontrolných dní</li><li>Fotodokumentácia a zápis z kontrol</li><li>Evidencia chýb a nedostatkov</li></ul></details>
+        </article>
+        <article class="sv" data-i="2">
+          <div class="sv-ph"><img src="img/sluzba-manazment-1000.webp" srcset="img/sluzba-manazment-640.webp 640w, img/sluzba-manazment-1000.webp 1000w" sizes="(max-width:1000px) 100vw, 10px" width="1000" height="1250" alt="Stavenisko bytových domov s debnením a materiálom na skládke" loading="lazy" decoding="async"></div>
+          <h3>Stavebný manažment</h3>
+          <p>Prevedieme stavbu z projektu do realizácie systémom generálneho dodávateľa, menšiu aj väčšiu.</p>
+          <ul class="scope"><li>Výberové konania na jednotlivé profesie</li><li>Koordinácia subdodávateľov</li><li>Materiál a pracovné kapacity</li><li>Dodržanie kvality, postupu a schváleného rozpočtu</li><li>Pravidelný reporting o postupe, harmonograme a financiách</li></ul>
+          <details class="more"><summary>Celý rozsah<i></i></summary><ul class="scope"><li>Správcovia sietí a zameranie sietí</li><li>Geodetické vytýčenie stavby</li><li>Geologické prieskumy</li><li>Vedenie a organizovanie stavebnej činnosti</li><li>Technické poradenstvo</li><li>Kontrolné dni s profesistami a projektantmi</li></ul></details>
+        </article>
+        <article class="sv" data-i="3">
+          <div class="sv-ph"><img src="img/sluzba-inspekcia-1000.webp" srcset="img/sluzba-inspekcia-640.webp 640w, img/sluzba-inspekcia-1000.webp 1000w" sizes="(max-width:1000px) 100vw, 10px" width="1000" height="1250" alt="Nová chodba materskej školy s farebným podhľadom pred odovzdaním" loading="lazy" decoding="async"></div>
+          <h3>Inšpekcia nehnuteľností</h3>
+          <p>Skontrolujeme byt alebo dom pri preberaní od developera, predajcu alebo stavebnej firmy.</p>
+          <ul class="scope"><li>Kontrola stavby pri preberaní</li><li>Preverenie technického stavu nehnuteľnosti</li><li>Vyhotovenie posudku</li></ul>
+          
+        </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POSTUP – stavba rastie -->
+  <section class="postup" id="postup" aria-labelledby="postup-h">
+    <div class="pin">
+      <div class="wrap">
+        <div class="pin-l">
+          <h2 id="postup-h">Technický dozor v&nbsp;troch krokoch</h2>
+          <p class="lead">Dozor robíme trvalý alebo občasný. Postup je rovnaký, mení sa počet kontrol na stavbe.</p>
+          <ol class="steps" id="steps">
+            <li class="step on"><span class="n">1</span><h3>Prejdeme projekt a zmluvu</h3><p>Poradíme pri výbere dodávateľa a zmluve o dielo a overíme podmienky stavebného povolenia.</p></li>
+            <li class="step"><span class="n">2</span><h3>Kontrolujeme stavbu počas prác</h3><p>Kontrolné dni so zápisom a fotkami, kontrola pred zakrytím, súpisy prác a harmonogram.</p></li>
+            <li class="step"><span class="n">3</span><h3>Preberáme stavbu za vás</h3><p>Zoznam vád a nedorobkov, kontrola konečnej faktúry a zádržného, účasť na kolaudácii.</p></li>
+          </ol>
+        </div>
+      </div>
+      <div class="marks" id="marks" aria-hidden="true"></div>
+      <div class="phase" aria-hidden="true"><b id="phase">Základy</b><i><u id="phase-b"></u></i></div>
+    </div>
+  </section>
+
+  <!-- REALIZÁCIE ZA DODÁVATEĽA -->
+  <section class="sec" id="referencie" aria-labelledby="real-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="real-h">Stavby, ktoré sme viedli za&nbsp;dodávateľa</h2>
+        <p class="lead">Ako stavbyvedúci a projektoví manažéri generálneho dodávateľa sme 20 rokov viedli stavby na Slovensku aj v Holandsku.</p>
+      </div>
+      <div class="pro">
+        <ul class="pro-l" id="pro-l">
+          <li><button type="button" data-i="0" aria-pressed="true"><b>Most Stadsbrug</b><span>Nijmegen, Holandsko</span></button><img src="img/p-nijmegen-1400.webp" srcset="img/p-nijmegen-700.webp 700w, img/p-nijmegen-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Oblúk mosta Stadsbrug počas výstavby nad riekou" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="1" aria-pressed="false"><b>Administratívna budova Westend Crossing</b><span>Bratislava</span></button><img src="img/p-westend-1400.webp" srcset="img/p-westend-700.webp 700w, img/p-westend-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Sklená administratívna budova Westend Crossing" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="2" aria-pressed="false"><b>Hotel Yasmín, rekonštrukcia</b><span>Košice</span></button><img src="img/p-yasmin-1400.webp" srcset="img/p-yasmin-700.webp 700w, img/p-yasmin-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Výšková budova hotela Yasmín" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="3" aria-pressed="false"><b>Diaľnica s tunelom A4</b><span>Leiderdorp, Holandsko</span></button><img src="img/p-tunel-1400.webp" srcset="img/p-tunel-700.webp 700w, img/p-tunel-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Stavba diaľnice s tunelom z vtáčej perspektívy" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="4" aria-pressed="false"><b>Aquapark, rekonštrukcia</b><span>Kováčová</span></button><img src="img/p-aquapark-1400.webp" srcset="img/p-aquapark-700.webp 700w, img/p-aquapark-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Krytý bazén pod drevenou strešnou konštrukciou" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="5" aria-pressed="false"><b>Administratívna budova PSJ II</b><span>Bratislava</span></button><img src="img/p-psj-1400.webp" srcset="img/p-psj-700.webp 700w, img/p-psj-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Biela administratívna budova pred odovzdaním" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="6" aria-pressed="false"><b>Priemyselná hala Technogym II</b><span>Malý Krtíš</span></button><img src="img/p-technogym-1400.webp" srcset="img/p-technogym-700.webp 700w, img/p-technogym-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Priemyselná hala Technogym zo vzduchu" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="7" aria-pressed="false"><b>Administratívna budova Lidl</b><span>Bratislava</span></button><img src="img/p-lidl-1400.webp" srcset="img/p-lidl-700.webp 700w, img/p-lidl-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Biela administratívna budova Lidl" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="8" aria-pressed="false"><b>Hnedý priemyselný park</b><span>Krompachy</span></button><img src="img/p-krompachy-1400.webp" srcset="img/p-krompachy-700.webp 700w, img/p-krompachy-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Hala priemyselného parku s presklenou fasádou" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="9" aria-pressed="false"><b>Letisko, rekonštrukcia</b><span>Žilina</span></button><img src="img/p-letisko-1400.webp" srcset="img/p-letisko-700.webp 700w, img/p-letisko-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Budova letiska v Žiline" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="10" aria-pressed="false"><b>Žilinská univerzita, rekonštrukcia</b><span>Žilina</span></button><img src="img/p-univerzita-1400.webp" srcset="img/p-univerzita-700.webp 700w, img/p-univerzita-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Budova Žilinskej univerzity" loading="lazy" decoding="async"></li>
+          <li><button type="button" data-i="11" aria-pressed="false"><b>Výučbové centrum VŠVU, rekonštrukcia</b><span>Kremnica</span></button><img src="img/p-kremnica-1400.webp" srcset="img/p-kremnica-700.webp 700w, img/p-kremnica-1400.webp 1400w" sizes="(max-width:1000px) 82vw, 10px" width="1400" height="1050" alt="Výučbové centrum VŠVU v Kremnici" loading="lazy" decoding="async"></li>
+        </ul>
+        <div class="pro-st" id="pro-st" aria-hidden="true">
+          <img class="on" src="img/p-nijmegen-1400.webp" srcset="img/p-nijmegen-700.webp 700w, img/p-nijmegen-1400.webp 1400w" sizes="(max-width:1000px) 10px, 50vw" width="1400" height="1050" alt="" loading="lazy" decoding="async">
+          <img data-src="img/p-westend-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-yasmin-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-tunel-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-aquapark-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-psj-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-technogym-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-lidl-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-krompachy-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-letisko-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-univerzita-1400.webp" width="1400" height="1050" alt="" decoding="async">
+          <img data-src="img/p-kremnica-1400.webp" width="1400" height="1050" alt="" decoding="async">
+        </div>
+      </div>
+      <p class="also">Ďalej predajňa Lidl v Bratislave, Vodné dielo Žilina, Stoličný potok v Modre a Mierové námestie v Trenčíne.</p>
+    </div>
+  </section>
+
+  <!-- DOZOR INVESTORA -->
+  <section class="sec sec--t" id="dozor-investora" aria-labelledby="doz-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="doz-h">Referencie z&nbsp;dozoru investora</h2>
+        <p class="lead">Výber stavieb z posledných rokov, na ktorých sme robili stavebný alebo technický dozor.</p>
+      </div>
+      <div class="mos">
+        <article class="mo mo-a"><img src="img/m-hrebienok-1400.webp" srcset="img/m-hrebienok-700.webp 700w, img/m-hrebienok-1400.webp 1400w" sizes="(max-width:1000px) 100vw, 50vw" width="1400" height="1400" alt="Biely polyfunkčný dom s plochou strechou v lese na Hrebienku" loading="lazy" decoding="async"><div><h3>Polyfunkčný objekt na Hrebienku</h3><p>Bratislava</p></div></article>
+        <article class="mo mo-b"><img src="img/m-green-1300.webp" srcset="img/m-green-700.webp 700w, img/m-green-1300.webp 1300w" sizes="(max-width:1000px) 100vw, 50vw" width="1300" height="650" alt="Rad bielych domov Green Avenue v Nitre zo vzduchu" loading="lazy" decoding="async"><div><h3>Green Avenue</h3><p>Nitra</p></div></article>
+        <article class="mo mo-c"><img src="img/ref-cizs-sladkovicovo-820.webp" srcset="img/ref-cizs-sladkovicovo-420.webp 420w, img/ref-cizs-sladkovicovo-820.webp 820w" sizes="(max-width:640px) 100vw, 25vw" width="820" height="820" alt="Oranžovo-biela budova zdravotného centra v Sládkovičove" loading="lazy" decoding="async"><div><h3>Centrum integrovanej zdravotnej starostlivosti</h3><p>Sládkovičovo</p></div></article>
+        <article class="mo mo-d"><img src="img/ref-ms-zalesie-820.webp" srcset="img/ref-ms-zalesie-420.webp 420w, img/ref-ms-zalesie-820.webp 820w" sizes="(max-width:640px) 100vw, 25vw" width="820" height="820" alt="Materská škola v Zálesí s novou prístavbou, pohľad z dronu" loading="lazy" decoding="async"><div><h3>Rozšírenie materskej školy</h3><p>Zálesie</p></div></article>
+        <article class="mo mo-e"><img src="img/m-cng-1000.webp" srcset="img/m-cng-500.webp 500w, img/m-cng-1000.webp 1000w" sizes="(max-width:1000px) 100vw, 40vw" width="1000" height="625" alt="Plniaca stanica CNG pri ceste v Trenčíne" loading="lazy" decoding="async"><div><h3>Plniaca stanica CNG</h3><p>Trenčín</p></div></article>
+        <article class="mo mo-f"><img src="img/m-park-1300.webp" srcset="img/m-park-700.webp 700w, img/m-park-1300.webp 1300w" sizes="(max-width:1000px) 100vw, 60vw" width="1300" height="650" alt="Nový chodník medzi stromami v mestskom parku Sládkovičovo" loading="lazy" decoding="async"><div><h3>Revitalizácia mestského parku</h3><p>Sládkovičovo</p></div></article>
+      </div>
+      <p class="also">Rodinné domy na bratislavskom Kamzíku, v Hrubej Borši, Kalinkove, Sládkovičove, Poltári, Rovinke, Kostolišti, Brezničke, Miloslavove a Blahovej.</p>
+    </div>
+  </section>
+
+  <!-- OPRÁVNENIA -->
+  <section class="sec sec--2" id="opravnenia" aria-labelledby="op-h">
+    <div class="wrap auth">
+      <div>
+        <h2 id="op-h">Oprávnenia SKSI a&nbsp;osvedčenie ISO&nbsp;9001</h2>
+        <p class="lead">Oprávnenia zo Slovenskej komory stavebných inžinierov a kvalifikačné osvedčenie pre systém manažérstva kvality podľa STN EN ISO 9001:2016.</p>
+        <div class="lic">
+          <div><h3>Stavebný dozor</h3><ul><li>Pozemné stavby</li><li>Mosty</li><li>Dopravné stavby</li></ul></div>
+          <div><h3>Stavbyvedúci</h3><ul><li>Pozemné stavby</li><li>Mosty</li><li>Potrubné, energetické a iné líniové stavby</li></ul></div>
+        </div>
+      </div>
+      <div class="cert"><img src="img/certifikat-iso-900.webp" srcset="img/certifikat-iso-520.webp 520w, img/certifikat-iso-900.webp 900w" sizes="(max-width:1000px) 70vw, 420px" width="900" height="1350" alt="Kvalifikačné osvedčenie pre systém manažérstva kvality STN EN ISO 9001:2016" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- OTÁZKY -->
+  <section class="sec" id="otazky" aria-labelledby="faq-h">
+    <div class="wrap faq-g">
+      <div>
+        <h2 id="faq-h">Otázky investorov</h2>
+        <p class="lead">Čo sa nás pýtajú pred podpisom zmluvy o dozore.</p>
+        <a class="link" href="#ponuka">Napísať vlastnú otázku</a>
+      </div>
+      <div>
+        <details open><summary>Aký je rozdiel medzi stavebným a technickým dozorom?<i></i></summary><p>Stavebný dozor vyžaduje stavebný zákon pri svojpomocnej výstavbe. Technický dozor si investor objedná zmluvou a zastupuje ho pri kontrole kvality, termínov a ceny.</p></details>
+        <details><summary>Potrebujem dozor aj pri rodinnom dome?<i></i></summary><p>Ak staviate svojpomocne, stavebný úrad pri povolení žiada stavebný dozor. Podpíšeme tlačivo a kontrolujeme stavbu až po kolaudáciu.</p></details>
+        <details><summary>Musí byť dozor na stavbe každý deň?<i></i></summary><p>Nie. Technický dozor robíme trvalý aj občasný, podľa veľkosti stavby a vašich požiadaviek.</p></details>
+        <details><summary>Skontrolujete byt pri preberaní od developera?<i></i></summary><p>Áno. Preveríme technický stav nehnuteľnosti a o zistených vadách napíšeme posudok.</p></details>
+        <details><summary>Kde robíte dozor?<i></i></summary><p>Sídlime v Sládkovičove a pracujeme v Bratislave a okolí. Dozor sme robili aj v Nitre, Trenčíne a Trnave.</p></details>
+      
+      </div>
+    </div>
+  </section>
+
+  <!-- PONUKA -->
+  <section class="sec offer-s" id="ponuka" aria-labelledby="po-h">
+    <img class="offer-bg" src="img/vila-2000.webp" srcset="img/vila-900.webp 900w, img/vila-2000.webp 2000w" sizes="100vw" width="2000" height="1125" alt="" loading="lazy">
+    <div class="wrap offer">
+      <div>
+        <h2 id="po-h">Ponuka na dozor vašej stavby</h2>
+        <p class="lead">Napíšte, čo a kde staviate. Pošleme rozsah dozoru a cenu e-mailom.</p>
+        <div class="contact">
+          <a class="big" href="tel:+421908542579">+421 908 542 579</a>
+          <a class="big" href="tel:+421911916616">+421 911 916 616</a>
+          <a href="mailto:info@goodhouse.sk">info@goodhouse.sk</a>
+        </div>
+      </div>
+      <form id="form" action="mailto:info@goodhouse.sk" method="post" enctype="text/plain" novalidate>
+        <div class="f"><label for="f-name">Meno</label><input id="f-name" name="meno" type="text" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name" hidden>Napíšte svoje meno.</p></div>
+        <div class="f"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email"><p class="err" id="e-email" hidden>Napíšte e-mail so zavináčom, napríklad meno@domena.sk.</p></div>
+        <div class="f"><label for="f-place">Obec stavby</label><input id="f-place" name="obec" type="text" autocomplete="address-level2" required aria-describedby="e-place"><p class="err" id="e-place" hidden>Napíšte obec, kde stavba stojí.</p></div>
+        <div class="f"><label for="f-kind">Druh stavby</label><input id="f-kind" name="stavba" type="text" autocomplete="off" required aria-describedby="e-kind"><p class="err" id="e-kind" hidden>Napíšte, čo staviate, napríklad rodinný dom.</p></div>
+        <div class="f full"><label for="f-msg">Čo od dozoru potrebujete</label><textarea id="f-msg" name="sprava" rows="5"></textarea></div>
+        <button class="btn btn--p" type="submit">Požiadať o ponuku<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button>
+        <p class="status" role="status" id="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="foot-g">
+      <div><a class="brand" href="#top"><img src="img/logo-white.png" width="360" height="71" alt="Good House" loading="lazy"></a><p>Stavebný a technický dozor zo Sládkovičova</p></div>
+      <div><h3>Kontakt</h3><ul><li><a href="tel:+421908542579">+421 908 542 579</a></li><li><a href="tel:+421911916616">+421 911 916 616</a></li><li><a href="mailto:info@goodhouse.sk">info@goodhouse.sk</a></li><li><a href="https://www.facebook.com/goodhousesk" rel="noopener">Facebook</a></li></ul></div>
+      <div><h3>Na stránke</h3><ul><li><a href="#sluzby">Služby</a></li><li><a href="#postup">Postup</a></li><li><a href="#referencie">Referencie</a></li><li><a href="#opravnenia">Oprávnenia</a></li></ul></div>
+      <div><h3>GOOD HOUSE s.r.o.</h3><p>Fučíkova 698/264<br>925 21 Sládkovičovo</p><p>IČO 52408621<br>IČ DPH SK2121045905</p><p>Okresný súd Trnava, oddiel Sro, vložka č. 44820/T</p></div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Good House s.r.o.</span><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a></div>
+  </div>
+</footer>
+
+<nav class="bar" id="bar" aria-label="Rýchle akcie"><a class="btn btn--g" href="tel:+421908542579" aria-label="Zavolať +421 908 542 579"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5 9 4l1.2 4-2 1.6a13 13 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.5c0 1.700-1.300 3-3 3A14.500 14.500 0 0 1 3.500 6.500c0-1.700 1.300-3 3-3z"/></svg></a><a class="btn btn--p" href="#ponuka">Požiadať o ponuku</a></nav>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
