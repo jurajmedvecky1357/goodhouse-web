@@ -39,7 +39,9 @@ button,input,textarea{font:inherit;color:inherit}
 
 /* hlavička */
 .hd{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--hdr);display:flex;align-items:center;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-.hd.solid{background:rgba(5,9,15,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.hd.solid{background:rgba(5,9,15,.86);border-color:var(--line)}
+/* rozmazanie je na vlastnej vrstve: priamo na .hd by mobilné menu (position:fixed) malo výšku lišty namiesto displeja */
+.hd.solid::before{content:"";position:absolute;inset:0;z-index:-1;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .hd .wrap{display:flex;align-items:center;gap:clamp(18px,2vw,34px)}
 .brand{display:flex;align-items:center}
 .brand img{height:36px;width:auto}
